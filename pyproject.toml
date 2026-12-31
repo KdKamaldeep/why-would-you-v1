@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "why-would-you-pipeline"
+version = "2.0.0"
+description = "Open-source vertical facts video pipeline"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+tts = ["kokoro>=0.9", "numpy", "soundfile"]
+video = ["diffusers", "torch", "accelerate", "imageio", "imageio-ffmpeg"]
+subtitles = ["faster-whisper"]
+dev = ["pytest"]
+
+[project.scripts]
+why-would-you = "pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
