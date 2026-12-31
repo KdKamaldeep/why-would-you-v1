@@ -127,3 +127,4 @@ loras/
 *.mov
 temp/
 tmp/
+outputs/
